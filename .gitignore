@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+data/*
+!data/README.md
+!data/basis_p1.npz
+!data/basis_m01.npz
+!data/basis_sel.npy
+europa-fisher-salts/
+*.part.jsonl
